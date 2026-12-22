@@ -4,6 +4,9 @@
 - Type: Zilla Slab (italic for the wordmark, like the sign) + Public Sans. Factual headline from the bio.
 - Salvador's story and quote are from BikeVibe and Time Out (quote translated from English): confirm with him. Well-known customers are not mentioned.
 
+## v2 (22 Dec 2026)
+The hero is the burgundy of the shopfront, with a properly drawn classic bicycle. Salvador's own words are the headline of his section. The two workshops are plain text with live status. Signature motion: the bicycle rides in once, with the wheels turning exactly as far as it travels.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
